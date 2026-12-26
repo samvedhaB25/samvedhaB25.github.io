@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samvedha Basireddy, software engineer</title>
+<meta name="claude:search" content="The portfolio of Samvedha Basireddy for software engineering internships. It shows an introduction, projects with simple architecture diagrams, experience, education, skills and contact links, in a clean blue and white layout.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--ink:#14213d;--soft:#4d5a76;--line:#d5deec;--blue:#2446d8;--tint:#e8eefc;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#10182b;--ink:#e9eefb;--soft:#a8b4d0;--line:#2b3754;--blue:#8ea6ff;--tint:#18233f;--on:#10182b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+main,header,footer{max-width:1040px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+a{color:var(--blue);font-weight:600;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+header{padding-top:28px}
+.note{font-size:15px;color:var(--soft);background:var(--tint);padding:8px 14px;border-radius:6px}
+nav{display:flex;justify-content:flex-end;gap:24px;flex-wrap:wrap;margin-top:16px}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);font-weight:800;margin:56px 0 20px}
+.intro{font-size:1.35rem;max-width:34em;margin:0 0 72px}
+
+h2{font-size:2rem;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+article{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:48px 0;border-bottom:1px solid var(--line)}
+h3{font-size:1.9rem;font-weight:600}
+.when{font-size:15px;color:var(--soft);margin:6px 0 0}.what{font-size:1.2rem;margin-top:10px}.text p{max-width:34em}
+.result{font-weight:600}
+ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+li{font-size:15px;padding:2px 10px;border:1px solid var(--line);border-radius:4px}
+.links{display:flex;gap:24px}
+figure{margin:0;background:var(--tint);border-radius:12px;padding:20px}
+svg{display:block;width:100%;max-width:340px;margin:auto}
+.box{fill:var(--bg);stroke:var(--blue);stroke-width:1.5}.key{fill:var(--blue)}
+.wire,.tip{fill:none;stroke:var(--blue);stroke-width:1.5}
+text{fill:var(--ink);font-size:16px;text-anchor:middle}text.on{fill:var(--on)}
+@media (max-width:720px){article{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+.job{display:grid;grid-template-columns:1fr 1.6fr;gap:32px;padding:32px 0;border-bottom:1px solid var(--line)}
+.job h3{font-size:1.35rem}.job ul{display:block;list-style:disc;margin:0;padding-left:20px}
+.job li{font-size:18px;border:0;padding:0;margin-bottom:8px}
+#experience{padding-top:72px}
+@media (max-width:720px){.job{grid-template-columns:minmax(0,1fr);gap:12px}}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;padding:72px 0}
+.about h2{font-size:1.4rem;margin-bottom:12px}
+footer{padding-bottom:64px}
+</style>
+</head>
+<body>
+<header>
+  <nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <h1>Samvedha Basireddy</h1>
+  <p class="intro">Computer engineering student at the University of Washington's Allen School, looking for a software engineering internship in summer 2027. I build full-stack apps, machine learning pipelines and software for autonomous drones.</p>
+</header>
+<main>
+<section id="projects">
+<h2>Projects</h2>
+<article>
+  <div class="text">
+    <h3>College Planner</h3>
+    <p class="when">May 2026 to present</p>
+    <p class="what">A full-stack platform for keeping track of scattered college applications.</p>
+    <p>I own its development: 10+ features, 8+ Spring Boot REST APIs backed by PostgreSQL, sign-in with AWS Cognito and deployment on AWS with Kubernetes.</p>
+    <p class="result">Improved UI responsiveness by 25% with memoization and lazy loading.</p>
+    <ul><li>React</li><li>TypeScript</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>Kubernetes</li><li>AWS</li></ul>
+  </div>
+  <figure><svg viewBox="0 0 320 240" role="img" aria-label="How College Planner works: React client, then Spring Boot APIs, then PostgreSQL"><rect class="box" x="60" y="20" width="200" height="44" rx="6"/><text class="" x="160" y="47">React client</text><path class="wire" d="M160 64V98"/><path class="tip" d="M155 91l5 7 5-7"/><rect class="key" x="60" y="98" width="200" height="44" rx="6"/><text class="on" x="160" y="125">Spring Boot APIs</text><path class="wire" d="M160 142V176"/><path class="tip" d="M155 169l5 7 5-7"/><rect class="box" x="60" y="176" width="200" height="44" rx="6"/><text class="" x="160" y="203">PostgreSQL</text></svg></figure>
+</article>
+<article>
+  <div class="text">
+    <h3>ADC binding affinity pipeline</h3>
+    <p class="when">June 2026 to present</p>
+    <p class="what">A machine learning pipeline that predicts how strongly antibodies bind to antigens.</p>
+    <p>I'm engineering ESM-2 and physicochemical features and benchmarking a neural network against Random Forest and XGBoost.</p>
+    <p class="result">Covers 1,100+ protein pairs.</p>
+    <ul><li>Python</li><li>PyTorch</li><li>ESM-2</li><li>scikit-learn</li><li>Biopython</li><li>NumPy</li></ul>
+  </div>
+  <figure><svg viewBox="0 0 320 240" role="img" aria-label="How ADC binding affinity pipeline works: Protein pairs, then ESM-2 features, then Affinity prediction"><rect class="box" x="60" y="20" width="200" height="44" rx="6"/><text class="" x="160" y="47">Protein pairs</text><path class="wire" d="M160 64V98"/><path class="tip" d="M155 91l5 7 5-7"/><rect class="key" x="60" y="98" width="200" height="44" rx="6"/><text class="on" x="160" y="125">ESM-2 features</text><path class="wire" d="M160 142V176"/><path class="tip" d="M155 169l5 7 5-7"/><rect class="box" x="60" y="176" width="200" height="44" rx="6"/><text class="" x="160" y="203">Affinity prediction</text></svg></figure>
+</article>
+<article>
+  <div class="text">
+    <h3>OneTouch</h3>
+    <p class="when">October 2026</p>
+    <p class="what">A finance app that helps choose which card to use for a purchase.</p>
+    <p>Built with a four-person team. It weighs rewards, spending caps, balances and purchase constraints, and uses local generative AI for personalized recommendations.</p>
+    <p class="result">Analyzes 12 months of transaction history.</p>
+    <ul><li>Swift</li><li>SwiftUI</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Generative AI</li></ul>
+  </div>
+  <figure><svg viewBox="0 0 320 240" role="img" aria-label="How OneTouch works: SwiftUI app, then FastAPI + local AI, then SQLite"><rect class="box" x="60" y="20" width="200" height="44" rx="6"/><text class="" x="160" y="47">SwiftUI app</text><path class="wire" d="M160 64V98"/><path class="tip" d="M155 91l5 7 5-7"/><rect class="key" x="60" y="98" width="200" height="44" rx="6"/><text class="on" x="160" y="125">FastAPI + local AI</text><path class="wire" d="M160 142V176"/><path class="tip" d="M155 169l5 7 5-7"/><rect class="box" x="60" y="176" width="200" height="44" rx="6"/><text class="" x="160" y="203">SQLite</text></svg></figure>
+</article>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="job"><div><h3>Software developer, Autonomous Flight Team</h3><p class="when">University of Washington<br>September 2025 to present</p></div><ul><li>Architected a Python GUI for drone operations with MAVLink telemetry and map-based mission planning, cutting manual test setup time by 30%.</li><li>Redesigned a polling system to be asynchronous with MAVSDK, sustaining 6 to 8 telemetry updates per second with no dropped connections.</li><li>Validated flight control in PX4 simulation and debugged a communication issue, preventing an unsafe flight test.</li></ul></div>
+<div class="job"><div><h3>AI / software engineering intern</h3><p class="when">Quadrant Technologies<br>June to August 2025</p></div><ul><li>Built a Llama 3 chatbot and 3 microservices for employee support, reducing average ticket resolution time by 20%.</li><li>Built and scaled 6 React dashboards serving real-time analytics to 100+ employees.</li><li>Cut query latency by 25% by fixing indexes and joins and rebuilding the data pipeline.</li></ul></div>
+<div class="job"><div><h3>Teaching assistant, introductory programming</h3><p class="when">UW Allen School<br>September 2026 to present</p></div><ul><li>Lead biweekly quiz sections for about 20 students and give one-on-one debugging help in weekly office hours.</li></ul></div>
+</section>
+<section class="about">
+  <div><h2>Education</h2><p>University of Washington<br>B.S. Computer Engineering, September 2024 to June 2028<br>GPA 3.8, Dean's List</p></div>
+  <div><h2>Coursework</h2><p>Data structures and algorithms, distributed systems, databases, systems programming, software design, networks, web development, machine learning</p></div>
+  <div><h2>Skills</h2><p>Java, Python, C/C++, Swift, JavaScript, TypeScript, SQL, HTML/CSS</p><p>React, Spring Boot, SwiftUI, PyTorch, scikit-learn</p><p>AWS, Google Cloud, Azure AI Foundry, Docker, Kubernetes, Linux, Git, PostgreSQL, SQLite</p></div>
+</section>
+</main>
+<footer id="contact">
+  <h2>Contact</h2>
+  <p>Email me at <a href="mailto:samvedhab@gmail.com">samvedhab@gmail.com</a></p>
+  <p class="links"><a href="https://github.com/samvedhaB25">GitHub</a><a href="https://www.linkedin.com/in/samvedha-basireddy-565a5026a/">LinkedIn</a></p>
+</footer>
+</body>
+</html>
